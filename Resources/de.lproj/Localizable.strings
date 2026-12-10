@@ -1,0 +1,42 @@
+/* Menu */
+"No battery devices connected" = "Keine Geräte mit Batterie verbunden";
+"%@: %lld%%" = "%@: %lld %%";
+"Menu Bar Layout" = "Anordnung in der Menüleiste";
+"Icon and Percentage" = "Symbol und Prozentwert";
+"Icon, Then Percentage" = "Symbol, dann Prozentwert";
+"Percentage, Then Icon" = "Prozentwert, dann Symbol";
+"Device Order" = "Reihenfolge der Geräte";
+"A to Z" = "A bis Z";
+"Z to A" = "Z bis A";
+"Low Battery Threshold" = "Schwellenwert";
+"Mouse" = "Maus";
+"Keyboard" = "Tastatur";
+"Other Devices" = "Andere Geräte";
+"%lld%%" = "%lld %%";
+"Notify at Threshold" = "Bei Schwellenwert benachrichtigen";
+"Remind When Putting Mac to Sleep" = "Beim Aktivieren des Ruhezustands erinnern";
+"Launch at Login" = "Bei der Anmeldung öffnen";
+"About ChargeMenu" = "Über ChargeMenu";
+"Check for Updates…" = "Nach Updates suchen …";
+"Update Available: %@…" = "Update verfügbar: %@ …";
+"Quit" = "Beenden";
+
+/* About panel and update check */
+"Battery levels of your mouse and keyboard in the menu bar." = "Batteriestand von Maus und Tastatur in der Menüleiste.";
+"A New Version Is Available" = "Eine neue Version ist verfügbar";
+"ChargeMenu %@ is available. You have version %@." = "ChargeMenu %1$@ ist verfügbar. Installiert ist Version %2$@.";
+"Download" = "Laden";
+"Later" = "Später";
+"ChargeMenu Is Up to Date" = "ChargeMenu ist aktuell";
+"Version %@ is the latest version." = "Version %@ ist die neueste Version.";
+"Could Not Check for Updates" = "Suche nach Updates fehlgeschlagen";
+"Check your internet connection and try again." = "Prüfe die Internetverbindung und versuche es erneut.";
+
+/* Notifications */
+"Low Battery" = "Batterie fast leer";
+"%@ is at %lld%%." = "%@ ist bei %lld %%.";
+"Charge Before You Go" = "Vor dem Gehen aufladen";
+
+/* Spoken reminder, and the voice that speaks it */
+"%@ battery at %lld percent." = "Batterie von %@ bei %lld Prozent.";
+"speech-voice" = "de-DE";
