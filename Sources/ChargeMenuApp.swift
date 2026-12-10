@@ -4,6 +4,7 @@ import ServiceManagement
 @main
 struct ChargeMenuApp: App {
     @StateObject private var monitor = BatteryMonitor()
+    @State private var launchAtLogin = SMAppService.mainApp.status == .enabled
     @StateObject private var updates = UpdateChecker()
     @AppStorage("notifyLow") private var notifyLow = false
     @AppStorage("remindOnSleep") private var remindOnSleep = false
@@ -65,9 +66,13 @@ struct ChargeMenuApp: App {
                 }
             ))
             Toggle("Launch at Login", isOn: Binding(
-                get: { SMAppService.mainApp.status == .enabled },
-                set: { enable in
-                    try? enable ? SMAppService.mainApp.register() : SMAppService.mainApp.unregister()
+                get: { launchAtLogin },
+                set: { _ in
+                    // Act on the real registration state, not on what the menu last displayed:
+                    // the menu is not redrawn after a change, so the value it passes in can be stale.
+                    let service = SMAppService.mainApp
+                    try? service.status == .enabled ? service.unregister() : service.register()
+                    launchAtLogin = service.status == .enabled
                 }
             ))
             Divider()
